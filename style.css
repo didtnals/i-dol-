@@ -1,0 +1,43 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Pretendard', sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f7f7f7;
+  color: #333;
+}
+
+.header {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.container {
+  padding: 20px;
+}
+
+.group-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+.group-card {
+  background: white;
+  border-radius: 16px;
+  padding: 40px 20px;
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+  font-size: 18px;
+  font-weight: bold;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform .2s, box-shadow .2s;
+}
+
+.group-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
